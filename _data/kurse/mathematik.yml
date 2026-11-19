@@ -87,19 +87,19 @@ kapitel:
         nr: "13"
         titel: Grenzwerte von Folgen
         desc: "Konvergenz, Divergenz, Grenzwertsätze und Eulersche Zahl"
-        pdf: /assets/pdfs/Grenzwerte_2_1.pdf
+        pdf: /assets/pdfs/Grenzwerte_Folgen.pdf
         quiz: /assets/quizzes/quiz_grenzwerte_folgen.html
       - id: d3
         nr: "14"
         titel: Grenzwerte im Unendlichen
         desc: Dominanzprinzip und waagerechte Asymptoten
-        pdf: /assets/pdfs/Funktion_2_2.pdf
+        pdf: /assets/pdfs/Grenzwerte_Unendlich.pdf
         quiz: /assets/quizzes/quiz_grenzwerte_funktionen_1.html
       - id: d4
         nr: "15"
         titel: Grenzwerte an einer Stelle
         desc: "Einseitige Grenzwerte, Polstellen und hebbare Lücken"
-        pdf: /assets/pdfs/Grenzwerte_2_2.pdf
+        pdf: /assets/pdfs/Grenzwerte_Stelle.pdf
         quiz: /assets/quizzes/quiz_grenzwerte_funktionen_2.html
       - id: d5
         nr: "16"
