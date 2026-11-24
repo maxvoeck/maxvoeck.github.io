@@ -54,7 +54,7 @@ kapitel:
       - id: m8
         nr: "10"
         titel: Budgetgerade
-        pdf: /assets/pdfs/WS_VWL_8-3.pdf
+        pdf: /assets/pdfs/Budgetgerade_1.pdf
         quiz: /assets/quizzes/quiz_budgetgerade.html
       - id: klausur-mikro
         nr: ★
