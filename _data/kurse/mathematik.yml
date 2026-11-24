@@ -105,7 +105,7 @@ kapitel:
         nr: "16"
         titel: Asymptoten
         desc: "Waagerechte, senkrechte und schräge Asymptoten"
-        pdf: /assets/pdfs/Grenzwerte_2_3.pdf
+        pdf: /assets/pdfs/Asymptoten.pdf
         quiz: /assets/quizzes/quiz_asymptoten.html
       - id: d6
         nr: "17"
