@@ -117,13 +117,13 @@ kapitel:
         nr: "18"
         titel: Ableitungsregeln
         desc: "Potenz-, Produkt-, Quotienten- und Kettenregel"
-        pdf: /assets/pdfs/Funktion_2_4.pdf
+        pdf: /assets/pdfs/Funktion_2_4_neu.pdf
         quiz: /assets/quizzes/quiz_ableitungsregeln.html
       - id: d8
         nr: "19"
         titel: Regel von de L’Hôpital
         desc: "Unbestimmte Ausdrücke: 0/0, ∞/∞, ∞·0"
-        pdf: /assets/pdfs/Hospital_2_1.pdf
+        pdf: /assets/pdfs/Hospital_2_1_neu.pdf
         quiz: /assets/quizzes/quiz_hospital.html
       - id: d9
         nr: "20"

@@ -53,9 +53,13 @@ kapitel:
         quiz: /assets/quizzes/quiz_marktformen.html
       - id: m8
         nr: "10"
-        titel: Budgetgerade
+        titel: "Budgetgerade I"
         pdf: /assets/pdfs/Budgetgerade_1.pdf
         quiz: /assets/quizzes/quiz_budgetgerade.html
+      - id: m8-2
+        nr: "11"
+        titel: "Budgetgerade II: Wenn sich etwas ändert"
+        pdf: /assets/pdfs/Budgetgerade_2.pdf
       - id: klausur-mikro
         nr: ★
         titel: Klausur Mikroökonomie
