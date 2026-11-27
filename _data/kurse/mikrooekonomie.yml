@@ -60,6 +60,11 @@ kapitel:
         nr: "11"
         titel: "Budgetgerade II: Wenn sich etwas ändert"
         pdf: /assets/pdfs/Budgetgerade_2.pdf
+      - id: uebung-mikro-1
+        nr: "Ü1"
+        titel: "Übung 1: Wirtschaft im Alltag"
+        desc: "Wiederholung: Bedürfnisse, Güter und Konsum"
+        pdf: /assets/pdfs/Wiederholung_Uebung_1.pdf
       - id: klausur-mikro
         nr: ★
         titel: Klausur Mikroökonomie
