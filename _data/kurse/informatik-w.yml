@@ -1,13 +1,14 @@
 # Moduldaten Informatik W-Kurs (1. Semester).
 # Neue Module hier eintragen — Modulzahlen werden automatisch berechnet.
 # Optionale Felder je Modul: desc, quiz, podcast, text
+# Optionales Feld je Kapitel: hinweis (kurzer Text unter der Überschrift)
 
 fortschritt_key: info-w-progress
 
 kapitel:
   - numeral: I
-    titel: Informatik
-    ueberschrift: false
+    titel: Grundlagen der Informatik
+    meta: "Abgeschlossen"
     module:
       - id: w1
         nr: "01"
@@ -89,3 +90,27 @@ kapitel:
           und Struktogramm, die passende Schleifenart wählen, Variablen mit Trace-Tabellen verfolgen
           und typische Fehler wie Endlosschleifen und falsche Grenzen finden
         pdf: /assets/pdfs/Info_W_5_1.pdf
+
+  - numeral: II
+    titel: Tabellenkalkulation mit Excel
+    hinweis: >-
+      Neuer Teil: Die Grundlagen der Informatik sind abgeschlossen, ab jetzt arbeiten wir
+      mit Excel. Sie arbeiten in jeder Stunde selbst in Excel mit.
+    module:
+      - id: e1
+        nr: "10"
+        titel: "Tabellen und erste Berechnungen"
+        desc: >-
+          Am Beispiel eines Einkaufs: Arbeitsmappe und Arbeitsblatt anlegen, Zelladressen finden,
+          eine Tabelle erstellen und lesbar machen, mit Formeln und Zellbezügen rechnen, Formeln
+          kopieren, mit SUMME die Gesamtkosten berechnen und Preise als Währung formatieren —
+          mit zwei Klausuraufgaben
+        pdf: /assets/pdfs/Info_W_Excel_01.pdf
+      - id: e2
+        nr: "11"
+        titel: "Zellbezüge, Prozentrechnung und Funktionen"
+        desc: >-
+          An einer Verkaufstabelle: Nettowert, Steuer und Bruttowert berechnen, mit Prozentwerten
+          rechnen, relative und absolute Zellbezüge unterscheiden, Summen und weitere Funktionen
+          nutzen und Rabatte berechnen — mit zwei Klausuraufgaben
+        pdf: /assets/pdfs/Info_W_Excel_02.pdf

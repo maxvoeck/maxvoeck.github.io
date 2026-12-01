@@ -201,7 +201,8 @@ body, html, .page-content, .wrapper, main {
   {%- assign makro_module = site.data.kurse.makrooekonomie.kapitel[0].module.size -%}
   {%- assign bwl_module = 0 -%}
   {%- for k in site.data.kurse.bwl.kapitel -%}{%- assign bwl_module = bwl_module | plus: k.module.size -%}{%- endfor -%}
-  {%- assign info_w_module = site.data.kurse["informatik-w"].kapitel[0].module.size -%}
+  {%- assign info_w_module = 0 -%}
+  {%- for k in site.data.kurse["informatik-w"].kapitel -%}{%- assign info_w_module = info_w_module | plus: k.module.size -%}{%- endfor -%}
 
   <!-- 1. Semester -->
   <section class="mw-kapitel">
@@ -231,7 +232,7 @@ body, html, .page-content, .wrapper, main {
         <span class="mw-fach-nr">03</span>
         <div>
           <h2>Informatik <span class="mw-kurs mw-kurs--w">W-Kurs</span></h2>
-          <div class="mw-fach-meta">{{ info_w_module }} {% if info_w_module == 1 %}Modul{% else %}Module{% endif %} · Daten, Binärsystem, ASCII, Logik</div>
+          <div class="mw-fach-meta">{{ info_w_module }} {% if info_w_module == 1 %}Modul{% else %}Module{% endif %} · Daten, Binärsystem, Logik, Algorithmen, Excel</div>
         </div>
         <span class="mw-fach-pfeil">&rarr;</span>
       </a>

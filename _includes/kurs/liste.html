@@ -36,6 +36,7 @@
       </span>
     </div>
     {%- endunless -%}
+    {%- if k.hinweis %}<p class="mw-kapitel-hinweis">{{ k.hinweis }}</p>{% endif -%}
 
     {%- if anzahl > 0 -%}
       <div class="mw-liste">
