@@ -129,13 +129,13 @@ kapitel:
         nr: "20"
         titel: Extrempunkte
         desc: "Notwendige und hinreichende Bedingungen, Sattelpunkte"
-        pdf: /assets/pdfs/Extremwert_2_1.pdf
+        pdf: /assets/pdfs/Extremstellen.pdf
         quiz: /assets/quizzes/quiz_extrempunkte.html
       - id: d10
         nr: "21"
         titel: Wendepunkte
         desc: Krümmungswechsel und dritte Ableitung
-        pdf: /assets/pdfs/Wendepunkt_2_1.pdf
+        pdf: /assets/pdfs/Wendestelle.pdf
         quiz: /assets/quizzes/quiz_wendepunkte.html
       - id: d11
         nr: "22"
