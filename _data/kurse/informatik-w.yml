@@ -115,3 +115,10 @@ kapitel:
           nutzen, Rabatte berechnen und in einer Praxisaufgabe den Einkauf eines Cafés planen —
           mit zwei Klausuraufgaben
         pdf: /assets/pdfs/Info_W_Excel_02.pdf
+      - id: e3
+        nr: "12"
+        titel: "Entscheidungen mit der WENN-Funktion"
+        desc: >-
+          In einer Lagerliste den Bestand mit dem Mindestbestand vergleichen und mit der
+          WENN-Funktion automatisch anzeigen, welche Artikel nachbestellt werden müssen.
+        pdf: /assets/pdfs/Info_W_Excel_03.pdf

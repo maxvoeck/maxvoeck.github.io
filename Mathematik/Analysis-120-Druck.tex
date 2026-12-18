@@ -1,0 +1,173 @@
+% Mit pdfLaTeX kompilieren. Alle Abbildungen entstehen direkt in LaTeX.
+\documentclass[a4paper,11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[ngerman]{babel}
+\usepackage{amsmath,newtxtext,newtxmath,tikz,fancyhdr}
+\usepackage[left=20mm,right=20mm,top=23mm,bottom=22mm,headheight=15pt]{geometry}
+\setlength{\parindent}{0pt}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\textsc{Mathematik \quad / \quad 1. Semester}}
+\fancyhead[R]{\small\textsc{Differentialrechnung}}
+\fancyfoot[L]{\small 120 Minuten \quad$\cdot$\quad 120 BE}
+\renewcommand{\footrulewidth}{0.4pt}
+\newcommand{\titel}[2]{\par{\Large\bfseries #1\par}\vspace{2mm}#2\par}
+\fancyfoot[R]{\small Klausur \quad \thepage\,/ 8}
+\newcounter{nr}
+% Vier Optionen, stets in der Reihenfolge A, B, C, D.
+\newcommand{\wahl}[2]{\begin{minipage}[c]{.49\linewidth}
+  \makebox[12mm][l]{\raisebox{-.5mm}{\fboxsep=0pt\fbox{\rule{0pt}{4mm}\rule{4mm}{0pt}}}\enspace\textbf{#1}}#2\end{minipage}}
+\newcommand{\frage}[5]{%
+  \par\vfill\stepcounter{nr}\noindent
+  \makebox[10mm][l]{\textbf{\thenr.}}%
+  \begin{minipage}[t]{\dimexpr\linewidth-10mm\relax}
+  #1\par\vspace{2.6mm}
+  \wahl{A}{#2}\hfill\wahl{B}{#3}\par\vspace{2.6mm}
+  \wahl{C}{#4}\hfill\wahl{D}{#5}
+  \end{minipage}\par}
+\newcommand{\weiter}{\vspace*{3mm}\newpage}
+\begin{document}
+\titel{Definitionsbereich und Grenzwerte}{
+Name \hrulefill\qquad Datum \rule{36mm}{.4pt}\par\medskip
+\textbf{40 Aufgaben mit je 3 BE.} Tafelwerk und Taschenrechner sind durchgehend erlaubt.
+Kreuzen Sie je Aufgabe genau eine Antwort an. Falsche, fehlende oder mehrfache Antworten zählen 0 BE. Rechenwege sind nicht erforderlich.}
+\medskip
+Für die Aufgaben 1 bis 5 gilt
+\[
+ f(x)=\frac{x^2-4}{x^2-x-2}.
+\]
+\frage{Welche Zahlen sind aus dem maximalen reellen Definitionsbereich ausgeschlossen?}
+{Nur $2$}{Nur $-1$}{$-1$ und $2$}{$-2$ und $2$}
+\frage{Welche Nullstellen besitzt $f$?}
+{Nur $-2$}{Nur $2$}{$-2$ und $2$}{Keine}
+\frage{An welchen Stellen besitzt $f$ eine Polstelle?}
+{Nur bei $2$}{Bei $-1$ und $2$}{Nur bei $-2$}{Nur bei $-1$}
+\frage{Welchen Wert hat der linksseitige Grenzwert $\displaystyle\lim_{x\to -1^-}f(x)$?}
+{$+\infty$}{$-\infty$}{$0$}{$1$}
+\frage{Bestimmen Sie $\displaystyle\lim_{x\to 2} f(x)$.}
+{$0$}{$\dfrac34$}{$\dfrac43$}{Der Grenzwert existiert nicht.}
+\weiter
+
+\titel{Verhalten im Unendlichen und Ableitungen}{Betrachten Sie die Funktionen jeweils auf ihrem maximalen reellen Definitionsbereich.}
+\frage{Welche waagerechte Asymptote besitzt der Graph von $g(x)=\dfrac{3x^2-5}{2x^2+1}$?}
+{$y=\dfrac32$}{$y=\dfrac23$}{$y=0$}{$y=-5$}
+\frage{Gegeben ist $p(x)=-2x^3+7x^2-1$. Welche Aussage gilt für $x\to-\infty$?}
+{$p(x)\to-\infty$}{$p(x)\to-1$}{$p(x)\to0$}{$p(x)\to+\infty$}
+\frage{Gegeben ist $g(x)=(2x^2-1)^3$. Welcher Term entspricht $g'(x)$?}
+{$3(2x^2-1)^2$}{$12x(2x^2-1)^2$}{$6x(2x^2-1)^2$}{$12x(2x^2-1)^3$}
+\frage{An welcher der folgenden Stellen hat der Graph von $h(x)=(x^2+1)(x-2)$ eine waagerechte Tangente?}
+{$x=1$}{$x=-1$}{$x=0$}{$x=2$}
+\frage{Welche Steigung hat der Graph von $r(x)=\dfrac{x^2+1}{x-1}$ an der Stelle $x=2$?}
+{$5$}{$4$}{$-1$}{$1$}
+\weiter
+
+\titel{Den Graphen der Ableitung lesen}{Aufgaben 11 bis 15}
+\begin{minipage}{.51\linewidth}
+Die Abbildung zeigt den Graphen von $f'$, der Ableitung einer ganzrationalen Funktion $f$.\par\medskip
+Die Parabel hat die Nullstellen $-2$ und $2$ und den Scheitelpunkt $S(0\mid-4)$.\par\medskip
+Zusätzlich ist $f(1)=2$ bekannt.
+\end{minipage}\hfill
+\begin{minipage}{.46\linewidth}
+\centering
+\begin{tikzpicture}[x=10mm,y=5mm,font=\small]
+\draw[gray!45,thin,xstep=10mm,ystep=5mm] (-3,-5) grid (3,5);
+\draw[->] (-3.15,0)--(3.35,0) node[right]{$x$};
+\draw[->] (0,-5)--(0,5.45) node[right]{$y$};
+\node[below left] at (-2,0){$-2$};
+\node[below right] at (2,0){$2$};
+\node[below left] at (0,-4){$-4$};
+\foreach \i in {-1,1} \node[below] at (\i,0){$\i$};
+\foreach \i in {-2,2,4} \node[left] at (0,\i){$\i$};
+\draw[very thick,domain=-3:3,samples=90] plot (\x,{\x*\x-4}) node[right]{$f'$};
+\end{tikzpicture}
+\end{minipage}
+\frage{In welchem Intervall ist $f$ streng monoton fallend?}
+{$(-4,-2)$}{$(2,4)$}{$(-2,2)$}{$(-3,0)$}
+\frage{Welche Extremstellen hat $f$?}
+{Hochstelle $-2$, Tiefstelle $2$}{Tiefstelle $-2$, Hochstelle $2$}{Nur eine Tiefstelle bei $0$}{Nur eine Hochstelle bei $0$}
+\frage{Welche Steigung hat die Tangente an den Graphen von $f$ bei $x=0$?}
+{$0$}{$2$}{$4$}{$-4$}
+\frage{Welche Gerade ist die Tangente an den Graphen von $f$ bei $x=1$?}
+{$y=-3x+2$}{$y=-3x+5$}{$y=3x-1$}{$y=-4x+6$}
+\frage{Wie viele Tangenten an den Graphen von $f$ sind parallel zu $y=-5x+1$?}
+{Genau eine}{Genau zwei}{Genau drei}{Keine}
+\weiter
+
+\titel{Höhenprofil eines Radwegs}{Für die Aufgaben 16 bis 20 gilt das Modell
+\[
+ h(x)=x^3-6x^2+9x+10,\qquad 0\le x\le 4.
+\]
+Dabei ist $x$ die horizontale Entfernung vom Start in Einheiten von $100\,\mathrm{m}$ und $h(x)$ die Höhe in Metern. Die Fahrt erfolgt in Richtung wachsender $x$-Werte. Alle Entfernungen werden horizontal gemessen.}
+\frage{Auf welcher Höhe endet der betrachtete Abschnitt?}
+{$10\,\mathrm{m}$}{$14\,\mathrm{m}$}{$12\,\mathrm{m}$}{$16\,\mathrm{m}$}
+\frage{Welche Extrempunkte liegen im Inneren des betrachteten Abschnitts?}
+{$H(1\mid14)$ und $T(3\mid10)$}{$H(3\mid10)$ und $T(1\mid14)$}
+{$H(1\mid10)$ und $T(3\mid14)$}{$H(2\mid12)$ und $T(3\mid10)$}
+\frage{In welcher Höhe liegt der Wendepunkt des Höhenprofils?}
+{$10\,\mathrm{m}$}{$12\,\mathrm{m}$}{$14\,\mathrm{m}$}{$2\,\mathrm{m}$}
+\frage{Welche Gerade ist die Wendetangente des Graphen von $h$?}
+{$y=-3x+18$}{$y=3x+6$}{$y=-3x+12$}{$y=-6x+24$}
+\frage{In welcher Entfernung vom Start erreicht die Wendetangente die Höhe $10\,\mathrm{m}$?}
+{$100\,\mathrm{m}$}{$200\,\mathrm{m}$}{Etwa $267\,\mathrm{m}$}{$300\,\mathrm{m}$}
+\weiter
+
+\titel{Asymptoten und Grenzwertverfahren}{Für die Aufgaben 21 bis 23 gilt
+\[
+ g(x)=\frac{2x^2-3x+5}{x-2},\qquad x\ne 2.
+\]}
+\frage{Welche Gerade ist die schräge Asymptote des Graphen von $g$?}
+{$y=2x-3$}{$y=x+1$}{$y=2x-1$}{$y=2x+1$}
+\frage{Wie verhält sich $g(x)$ bei Annäherung an $x=2$ von links bzw. von rechts?}
+{Links $+\infty$, rechts $-\infty$}{Links $-\infty$, rechts $+\infty$}{Beidseitig $+\infty$}{Beidseitig $-\infty$}
+\frage{Für welche $x$-Werte liegt der Graph von $g$ oberhalb seiner schrägen Asymptote?}
+{Genau für $x>2$}{Genau für $x<2$}{Für alle $x\ne2$}{Für keinen Wert von $x$}
+\frage{Bestimmen Sie den Grenzwert $\displaystyle\lim_{x\to3}\frac{x^2-9}{x^2-5x+6}$.}
+{$0$}{$3$}{$6$}{Der Grenzwert existiert nicht.}
+\frage{Welchen Wert liefert die Regel von de L'Hôpital für $\displaystyle\lim_{x\to0}\frac{\ln(1+3x)}{2x}$?}
+{$0$}{$\dfrac23$}{$1$}{$\dfrac32$}
+\weiter
+
+\titel{Ableitungen und Tangentengleichungen}{Bearbeiten Sie die Aufgaben 26 bis 30 unabhängig voneinander.}
+\frage{Für $x>0$ gilt $f(x)=\sqrt{x}+\dfrac6x$. Wie groß ist $f'(4)$?}
+{$-\dfrac18$}{$\dfrac58$}{$-\dfrac54$}{$\dfrac18$}
+\frage{Gegeben ist $g(x)=x^2(3x-1)^4$. Welcher faktorisierte Term ist gleich $g'(x)$?}
+{$2x(3x-1)^3(3x-1)$}{$8x(3x-1)^3$}{$2x(3x-1)^3(9x-1)$}{$2x(3x-1)^3(5x-1)$}
+\frage{An welchen Stellen ist die Tangente an den Graphen von $p(x)=x^3-6x^2+9x$ parallel zur Geraden $y=9x-2$?}
+{Nur bei $x=0$}{Bei $x=1$ und $x=3$}{Bei $x=-4$ und $x=0$}{Bei $x=0$ und $x=4$}
+\frage{Welche Gerade ist die Tangente an den Graphen von $q(x)=\dfrac{x+1}{x-1}$ bei $x=3$?}
+{$y=-0{,}5x+2$}{$y=-0{,}5x+3{,}5$}{$y=0{,}5x+0{,}5$}{$y=-2x+8$}
+\frage{Welchen spitzen Winkel bildet die Tangente an den Graphen von $f(x)=x^2+1$ bei $x=1$ mit der $x$-Achse? Runden Sie auf eine Nachkommastelle.}
+{$63{,}4^\circ$}{$26{,}6^\circ$}{$45{,}0^\circ$}{$76{,}0^\circ$}
+\weiter
+
+\titel{Monotonie und Extrempunkte}{Für die Aufgaben 31 bis 34 gilt
+\[
+ f(x)=x^4-8x^2+7,\qquad x\in\mathbb R.
+\]}
+\frage{Welche Liste enthält alle Stellen mit waagerechter Tangente und nur diese?}
+{$-2$ und $2$}{$-4$, $0$ und $4$}{$-2$, $0$ und $2$}{$-1$ und $1$}
+\frage{In welchem Intervall ist $f$ streng monoton steigend?}
+{$(-4,-2)$}{$(-1,1)$}{$(0,2)$}{$(-2,0)$}
+\frage{Welcher Punkt ist ein lokaler Hochpunkt des Graphen von $f$?}
+{$(2\mid-9)$}{$(0\mid7)$}{$(-2\mid-9)$}{$(0\mid0)$}
+\frage{Betrachten Sie nun nur das Intervall $[-1,3]$. Wie groß ist dort der größte Funktionswert von $f$?}
+{$16$}{$7$}{$0$}{$9$}
+\frage{Bei einer ganzrationalen Funktion $g$ wechselt $g'$ an der Stelle $2$ von negativ zu positiv. Zugleich gilt $g''(2)=0$. Was folgt daraus?}
+{Es liegt eine Hochstelle vor.}{Es liegt eine Tiefstelle vor.}{Es liegt ein Sattelpunkt vor.}{Es liegt keine Extremstelle vor.}
+\weiter
+
+\titel{Wendepunkte und Sattelpunkte}{Für die Aufgaben 36 bis 38 gilt
+\[
+ f(x)=x^3-6x^2+9x+1.
+\]}
+\frage{Welcher Punkt ist der Wendepunkt des Graphen von $f$?}
+{$(1\mid5)$}{$(3\mid1)$}{$(2\mid3)$}{$(2\mid-3)$}
+\frage{Welche Gleichung hat die Wendetangente des Graphen von $f$?}
+{$y=3x-3$}{$y=-3x+3$}{$y=-3x+9$}{$y=-6x+15$}
+\frage{In welchem Punkt schneidet die Wendetangente die $x$-Achse?}
+{$(-3\mid0)$}{$(1\mid0)$}{$(2\mid0)$}{$(3\mid0)$}
+\frage{Welche der folgenden Funktionen besitzt bei $x=1$ einen Sattelpunkt?}
+{$g(x)=(x-1)^3+2$}{$g(x)=(x-1)^2+2$}{$g(x)=(x-1)^3+x$}{$g(x)=(x+1)^3$}
+\frage{Der Graph von $h(x)=x^4-6x^2$ besitzt zwei Wendepunkte. Wie groß ist der Abstand dieser beiden Punkte voneinander?}
+{$1$}{$2$}{$4$}{$6$}
+\vspace*{3mm}
+\end{document}

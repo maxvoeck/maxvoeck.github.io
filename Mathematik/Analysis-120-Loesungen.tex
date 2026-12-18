@@ -1,0 +1,69 @@
+% Mit pdfLaTeX kompilieren. Alle Abbildungen entstehen direkt in LaTeX.
+\documentclass[a4paper,11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[ngerman]{babel}
+\usepackage{amsmath,newtxtext,newtxmath,tikz,fancyhdr}
+\usepackage[left=20mm,right=20mm,top=23mm,bottom=22mm,headheight=15pt]{geometry}
+\setlength{\parindent}{0pt}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\textsc{Mathematik \quad / \quad 1. Semester}}
+\fancyhead[R]{\small\textsc{Differentialrechnung}}
+\fancyfoot[L]{\small 120 Minuten \quad$\cdot$\quad 120 BE}
+\renewcommand{\footrulewidth}{0.4pt}
+\newcommand{\titel}[2]{\par{\Large\bfseries #1\par}\vspace{2mm}#2\par}
+\fancyfoot[R]{\small Lösungen \quad \thepage\,/ 4}
+\newcounter{nr}
+\newcommand{\loesung}[2]{\par\vfill\stepcounter{nr}%
+\makebox[19mm][l]{\textbf{\thenr.}\quad\textbf{#1}}%
+\begin{minipage}[t]{\dimexpr\linewidth-19mm\relax}#2\end{minipage}\par}
+\newcommand{\blocktitel}[1]{\titel{Lösungen zu den Aufgaben #1}{Je richtige Antwort 3 BE. Für falsche, fehlende oder mehrfache Antworten gibt es 0 BE.}}
+\begin{document}
+\blocktitel{1 bis 10}
+\loesung{C}{$x^2-x-2=(x-2)(x+1)$. Der Nenner verschwindet für $x=2$ und $x=-1$. Daher gilt $D_f=\mathbb R\setminus\{-1,2\}$.}
+\loesung{A}{$x^2-4=(x-2)(x+2)$. Von den beiden Nullstellen des Zählers gehört nur $-2$ zum Definitionsbereich.}
+\loesung{D}{Für $x\in D_f$ gilt $f(x)=\dfrac{x+2}{x+1}$. Bei $-1$ bleibt eine Polstelle, bei $2$ liegt eine hebbare Definitionslücke vor.}
+\loesung{B}{Für $x\to-1^-$ gilt $x+2\to1$ und $x+1\to0^-$. Damit folgt $\displaystyle\lim_{x\to-1^-}f(x)=-\infty$.}
+\loesung{C}{$\displaystyle\lim_{x\to2}\frac{x+2}{x+1}=\frac{2+2}{2+1}=\frac43$. Der Grenzwert existiert trotz der Definitionslücke.}
+\loesung{A}{Division durch $x^2$ liefert $\displaystyle\lim_{x\to\pm\infty}\frac{3-5/x^2}{2+1/x^2}=\frac32$. Die waagerechte Asymptote ist $y=\tfrac32$.}
+\loesung{D}{Für $x\to-\infty$ dominiert der Term $-2x^3$. Wegen $x^3\to-\infty$ folgt $p(x)\to+\infty$.}
+\loesung{B}{Nach der Kettenregel gilt $g'(x)=3(2x^2-1)^2\cdot4x=12x(2x^2-1)^2$.}
+\loesung{A}{$h'(x)=2x(x-2)+(x^2+1)=3x^2-4x+1=(3x-1)(x-1)$. Die Lösungen sind $\tfrac13$ und $1$. Nur $1$ steht zur Auswahl.}
+\loesung{C}{Die Quotientenregel ergibt $r'(2)=\dfrac{4\cdot1-5\cdot1}{1^2}=-1$.}
+\newpage
+\blocktitel{11 bis 20}
+\loesung{C}{Zwischen den Nullstellen $-2$ und $2$ liegt der Graph von $f'$ unter der $x$-Achse. Dort ist $f$ streng monoton fallend.}
+\loesung{A}{Bei $-2$ wechselt $f'$ von positiv zu negativ (Hochstelle), bei $2$ von negativ zu positiv (Tiefstelle).}
+\loesung{D}{Am Scheitelpunkt des Graphen der Ableitung liest man $f'(0)=-4$ ab.}
+\loesung{B}{Mit $f(1)=2$ und $f'(1)=-3$ folgt $t(x)=-3(x-1)+2=-3x+5$.}
+\loesung{D}{Es gilt $f'(x)\ge-4$ für alle $x$. Keine Tangente hat die Steigung $-5$.}
+\loesung{B}{Am Ende des Abschnitts ist $x=4$. Damit ist $h(4)=64-96+36+10=14$. Die Höhe beträgt $14\,\mathrm m$.}
+\loesung{A}{$h'(x)=3(x-1)(x-3)$ und $h''(x)=6x-12$. Aus $h''(1)=-6$ und $h''(3)=6$ sowie den Funktionswerten folgen $H(1\mid14)$ und $T(3\mid10)$.}
+\loesung{B}{$h''(2)=0$ und $h'''(2)=6\ne0$. Der Wendepunkt ist $W(2\mid12)$, die Höhe beträgt $12\,\mathrm m$.}
+\loesung{A}{$h'(2)=-3$. Die Tangente durch $W$ hat die Gleichung $t(x)=-3(x-2)+12=-3x+18$.}
+\loesung{C}{$-3x+18=10\iff x=\tfrac83$. Die Entfernung beträgt $\tfrac83\cdot100\,\mathrm m\approx267\,\mathrm m$.}
+\newpage
+\blocktitel{21 bis 30}
+\loesung{D}{Polynomdivision liefert $g(x)=2x+1+\dfrac7{x-2}$. Der Restterm strebt für $x\to\pm\infty$ gegen null, die Asymptote ist $y=2x+1$.}
+\loesung{B}{Der Zähler strebt gegen $7$. Der Nenner nähert sich von links der Null mit negativem, von rechts mit positivem Vorzeichen. Die Grenzwerte sind $-\infty$ bzw. $+\infty$.}
+\loesung{A}{$g(x)-(2x+1)=\dfrac7{x-2}>0\iff x>2$.}
+\loesung{C}{$\displaystyle\lim_{x\to3}\frac{(x-3)(x+3)}{(x-3)(x-2)}=\lim_{x\to3}\frac{x+3}{x-2}=6$.}
+\loesung{D}{Die Form $0/0$ erlaubt hier die Regel von de L'Hôpital.
+$\displaystyle\lim_{x\to0}\frac{\ln(1+3x)}{2x}=\lim_{x\to0}\frac3{2(1+3x)}=\frac32$.}
+\loesung{A}{$f'(x)=\dfrac1{2\sqrt x}-\dfrac6{x^2}$, also $f'(4)=\dfrac14-\dfrac6{16}=-\dfrac18$.}
+\loesung{C}{$g'(x)=2x(3x-1)^4+12x^2(3x-1)^3=2x(3x-1)^3(9x-1)$.}
+\loesung{D}{$p'(x)=9\iff 3x^2-12x+9=9\iff3x(x-4)=0$. Damit gilt $x=0$ oder $x=4$.}
+\loesung{B}{$q(3)=2$ und $q'(3)=\dfrac{-2}{(3-1)^2}=-\dfrac12$. Somit gilt $t(x)=-\tfrac12(x-3)+2=-0{,}5x+3{,}5$.}
+\loesung{A}{$f'(1)=2$. Der Anstiegswinkel ist $\alpha=\arctan(2)\approx63{,}4^\circ$.}
+\newpage
+\blocktitel{31 bis 40}
+\loesung{C}{$f'(x)=4x^3-16x=4x(x-2)(x+2)$. Die Nullstellen sind $-2$, $0$ und $2$.}
+\loesung{D}{Für $-2<x<0$ sind $x$ und $x-2$ negativ, $x+2$ ist positiv. Also gilt $f'(x)>0$.}
+\loesung{B}{$f'(0)=0$ und $f''(0)=-16<0$. Mit $f(0)=7$ ergibt sich der Hochpunkt $H(0\mid7)$.}
+\loesung{A}{An den Rändern gilt $f(-1)=0$ und $f(3)=16$. An den inneren Extremstellen gilt $f(0)=7$ und $f(2)=-9$. Das Maximum beträgt $16$.}
+\loesung{B}{Der Vorzeichenwechsel von $g'$ von negativ zu positiv belegt eine Tiefstelle. Das Kriterium über $g''$ allein liefert hier keine Entscheidung.}
+\loesung{C}{$f''(x)=6x-12$ wird bei $x=2$ null. Wegen $f'''(2)=6\ne0$ und $f(2)=3$ liegt der Wendepunkt bei $W(2\mid3)$.}
+\loesung{C}{$f'(2)=3\cdot 2^2-12\cdot2+9=-3$. Damit folgt $t(x)=-3(x-2)+3=-3x+9$.}
+\loesung{D}{$-3x+9=0\iff x=3$. Die Wendetangente schneidet die $x$-Achse in $(3\mid0)$.}
+\loesung{A}{Für $g(x)=(x-1)^3+2$ gilt $g'(1)=g''(1)=0$ und $g'''(1)=6\ne0$. Damit ist $S(1\mid2)$ ein Wendepunkt mit waagerechter Tangente.}
+\loesung{B}{$h''(x)=12(x^2-1)$ und $h'''(x)=24x$. Die Wendepunkte $(-1\mid-5)$ und $(1\mid-5)$ haben dieselbe Höhe. Ihr Abstand ist $1-(-1)=2$.}
+\end{document}
